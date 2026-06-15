@@ -1,0 +1,23 @@
+{
+  "name": "luxe-store",
+  "version": "2.0.0",
+  "description": "LUXE Store — secure e-commerce platform (Express + SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "create-admin": "node setup/create_admin.js"
+  },
+  "keywords": ["ecommerce", "express", "sqlite"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "express-rate-limit": "^7.4.1",
+    "express-session": "^1.19.0",
+    "helmet": "^7.1.0"
+  }
+}
